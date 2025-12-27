@@ -1,5 +1,5 @@
 ## Hi there 👋
-## I'm Kenny Nguyen, a Software Engineer and Game Developer
+A lot of my repositories and proprietary, please ask me if you would like to see samples of my work.
 
 <!--
 **Salslinger/Salslinger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
